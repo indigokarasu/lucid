@@ -155,16 +155,20 @@ Apply keyword checks to **extracted narrative text only** (lowercased). Never co
 
 ## Re-circulation Queue
 
-Entries added with:
+Entries added with (actual schema, as written by the lucid_dream_template.py curator):
 ```json
 {
-  "skill": "...",
-  "run_id": "...",
-  "journal": "...",
-  "added_at": "...",
+  "filepath": "...",
+  "relative_path": "...",
   "score": 3,
-  "reason": "Score in recirculation range (3-4): signal1(+N), signal2(+M)"
+  "reasoning": "signal1(+N); signal2(+M)",
+  "re_evaluations": 0,
+  "first_seen": "...",
+  "last_evaluated": "...",
+  "skill": "..."
 }
 ```
+
+Entries carry no `run_id`; match them on `filepath`.
 
 `re_evaluations` field defaults to 0. Use `e.get('re_evaluations') or 0` — older entries may have `null`.
