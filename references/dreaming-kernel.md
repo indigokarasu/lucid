@@ -42,7 +42,7 @@ The relationship domain stages interpretations for the User Dreaming contract. D
 from an Autobio observation id.
 
 The adapter does not edit `SOUL.md`. Autobio remains the sole owner of Indigo
-identity evolution and its existing framing contract ("Indigo is not Jared").
+identity evolution and its existing framing contract ("the agent is not the user").
 
 ## Legacy Lucid curator
 
